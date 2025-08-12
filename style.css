@@ -1,0 +1,37 @@
+.a{
+    display: flex;
+    justify-content: space-around;
+}
+.l{
+    text-align: center;
+}
+.z{
+    width: 558px;
+    height: 452px;
+    background-color: red;
+    color: white;
+    /* justify-content: center;
+    align-items: center; */
+    padding: 240px;
+    box-sizing: border-box;
+font-size: 40px;
+}
+.c{
+    width: 558px;
+    height: 452px;
+    background-color: red;
+    color: white;
+    /* justify-content: center;
+    align-items: center; */
+    padding: 240px;
+    box-sizing: border-box;
+    font-size: 40px;
+}
+.o{
+    display: flex;
+    justify-content: space-around;
+}
+.h{
+    display: flex;
+    justify-content: space-around;
+}
